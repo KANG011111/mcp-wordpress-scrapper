@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "wordpress": {
+      "type": "http",
+      "url": "$COPILOT_MCP_WORDPRESS_URL",
+      "requestInit": {
+        "headers": {
+          "Authorization": "$COPILOT_MCP_WORDPRESS_AUTHORIZATION"
+        }
+      },
+      "tools": [
+        "mcp-adapter-discover-abilities",
+        "mcp-adapter-get-ability-info",
+        "mcp-adapter-execute-ability"
+      ]
+    }
+  }
+}

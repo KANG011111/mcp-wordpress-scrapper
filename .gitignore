@@ -1,0 +1,20 @@
+# Ignore environment files
+.env
+.env.local
+
+# Node / PHP / system
+node_modules/
+vendor/
+composer.lock
+.DS_Store
+
+# IDE
+.vscode/
+
+# Local MCP servers config (contains secrets)
+mcp-servers.local.json
+
+# Workflow local artifacts
+output/
+reference/
+scripts/__pycache__/

@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "wordpress": {
+      "command": "node",
+      "args": [
+        "scripts/wordpress-mcp-guard.js"
+      ],
+      "env": {
+        "WP_API_URL": "https://your-site.com/wp-json/mcp/mcp-adapter-default-server",
+        "OAUTH_ENABLED": "false",
+        "WP_API_USERNAME": "",
+        "WP_API_PASSWORD": ""
+      }
+    }
+  }
+}
